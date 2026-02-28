@@ -1,0 +1,5 @@
+superuser:
+
+Nombre de usuario (leave blank to use 'alumnos'): api
+Dirección de correo electrónico: api@correo.com
+Password:api123
